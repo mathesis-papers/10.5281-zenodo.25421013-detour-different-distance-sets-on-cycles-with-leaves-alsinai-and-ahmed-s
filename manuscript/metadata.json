@@ -1,0 +1,23 @@
+{
+  "id": "alsinai-ahmed-sunlet-detour",
+  "revision": 2,
+  "problem_ids": [
+    "alsinai-ahmed-sunlet-detour"
+  ],
+  "topic": "The sunlet clause of Alsinai and Ahmed’s Problem 4.3 on detour different-distance sets",
+  "title": "Detour different-distance sets on cycles with leaves: Alsinai and Ahmed's sunlet problem",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer the sunlet part of Alsinai and Ahmed’s Problem 4.3 (arXiv:2611.26653v1, §4, p. 13) by showing that equal distances force entire groups of leaves and their common neighbour into the set, so both detour different-distance numbers are two. The same conclusion holds with any positive number of leaves at each cycle vertex. We classify all maximal pairs and show that replacing longest paths by shortest paths changes the family exactly when the cycle is a triangle.",
+  "summary": "With at least one leaf at each cycle vertex, maximal detour different-distance sets are exactly opposite-colour pairs for even cycles, pendant edges for odd cycles of length at least five, and cycle-vertex and leaf pairs for triangles.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/68671084335cbb19764e2bc53e8c339d367b1366/D5/S3/Combinatorics/Graph/Sunlet/DetourPath.lean"
+}

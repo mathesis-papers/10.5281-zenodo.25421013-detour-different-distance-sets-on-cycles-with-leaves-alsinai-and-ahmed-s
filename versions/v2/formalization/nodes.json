@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:alsinai-ahmed-sunlet-detour:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "68671084335cbb19764e2bc53e8c339d367b1366",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/68671084335cbb19764e2bc53e8c339d367b1366/D5/S3/Combinatorics/Graph/Sunlet/DetourPath.lean"
+      },
+      "lineage": "collected:alsinai-ahmed-sunlet-detour:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alsinai-ahmed-sunlet-detour",
+      "scope": "in_scope",
+      "statement": "For each distance the qualifying sets of \\(G\\) are the singletons\nand the pairs in the corresponding column below. Exactly the pairs\nare maximal. For even \\(n\\), \\(A,B\\) are the two colour classes of \\(G\\).\n\\begin{center}\n\\begin{tabular}{@{}lll@{}}\n\\toprule\nCycle & Detour pairs & Geodesic pairs\\\\\n\\midrule\n\\(n=3\\) & Any cycle vertex and any leaf & Pendant edges\\\\\nEven \\(n\\) & All pairs in \\(A\\times B\\) & All pairs in \\(A\\times B\\)\\\\\nOdd \\(n\\ge5\\) & Pendant edges & Pendant edges\\\\\n\\bottomrule\n\\end{tabular}\n\\end{center}\nThus \\(\\mathrm{dd}_D(G)=\\mathrm{DD}_D(G)=2\\). The three rows give\n\\(3L,\\ |A||B|,\\ L\\) maximal DDD pairs respectively, hence\n\\(9,\\ n^2,\\ n\\) for sunlets.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Detour different-distance sets on cycles with leaves: Alsinai and Ahmed's sunlet problem",
+      "toolchain": null,
+      "version": 2,
+      "work": "alsinai-ahmed-sunlet-detour"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:alsinai-ahmed-sunlet-detour:2:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "68671084335cbb19764e2bc53e8c339d367b1366",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/68671084335cbb19764e2bc53e8c339d367b1366/D5/S3/Combinatorics/Graph/Sunlet/DetourPath.lean"
+      },
+      "lineage": "collected:alsinai-ahmed-sunlet-detour:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alsinai-ahmed-sunlet-detour",
+      "scope": "in_scope",
+      "statement": "At most one index is full.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Detour different-distance sets on cycles with leaves: Alsinai and Ahmed's sunlet problem",
+      "toolchain": null,
+      "version": 2,
+      "work": "alsinai-ahmed-sunlet-detour"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:alsinai-ahmed-sunlet-detour:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "68671084335cbb19764e2bc53e8c339d367b1366",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/68671084335cbb19764e2bc53e8c339d367b1366/D5/S3/Combinatorics/Graph/Sunlet/DetourPath.lean"
+      },
+      "lineage": "collected:alsinai-ahmed-sunlet-detour:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alsinai-ahmed-sunlet-detour",
+      "scope": "in_scope",
+      "statement": "The induced subgraphs of DDD sets are \\(K_1,K_2\\) and, precisely when\n\\(n=3\\) or \\(n\\) is even, two isolated vertices. Neither detour number\nis one. The detour and geodesic families coincide exactly for \\(n\\ge4\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Detour different-distance sets on cycles with leaves: Alsinai and Ahmed's sunlet problem",
+      "toolchain": null,
+      "version": 2,
+      "work": "alsinai-ahmed-sunlet-detour"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:alsinai-ahmed-sunlet-detour:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "68671084335cbb19764e2bc53e8c339d367b1366",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/68671084335cbb19764e2bc53e8c339d367b1366/D5/S3/Combinatorics/Graph/Sunlet/DetourPath.lean"
+      },
+      "lineage": "collected:alsinai-ahmed-sunlet-detour:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "alsinai-ahmed-sunlet-detour",
+      "scope": "in_scope",
+      "statement": "For every \\(G\\) above with \\(n\\ge4\\), the two families coincide even\nthough the hypothesis of \\cite[Lemma~3.11, p.~13]{AA} fails.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Detour different-distance sets on cycles with leaves: Alsinai and Ahmed's sunlet problem",
+      "toolchain": null,
+      "version": 2,
+      "work": "alsinai-ahmed-sunlet-detour"
+    }
+  ]
+}
